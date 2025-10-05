@@ -1,0 +1,58 @@
+.box{
+    height: 100px;
+    width: 300px;
+    background-color: aquamarine;
+    /*animation-name: widthanimation  ;
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-delay: 0;
+    animation-iteration-count: infinite;
+    animation-direction: normal;*/
+    animation:coloranimate 2s ease-in 0s infinite normal; /*SHORTHAND FOR ANIMATION*/
+}
+
+@keyframes coloranimate {
+    0% {
+        background-color: red;
+    }
+    50% {
+        background-color: green;
+    }
+    80% {
+        background-color: pink;
+    }
+    100% {
+        background-color: yellow;
+    }
+}
+/*@keyframes fontanimation {
+    from{
+        font-size: 20px;
+        background-color: beige;
+        width: 20px;
+    }
+    to{
+        font-size: 40px;
+        background-color: blueviolet;
+        width: 400px;
+    }
+}*/
+
+/*@keyframes widthanimation {
+    from{
+        width: 20px;
+    }
+    to{
+        width: 400px;
+    }
+}
+
+@keyframes bgcolor {
+    from{
+        background-color: beige;
+    }
+    to{
+        background-color: blueviolet;
+    }
+}
+    */

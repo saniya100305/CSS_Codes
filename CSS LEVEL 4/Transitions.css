@@ -1,0 +1,14 @@
+div{
+        height:200px;
+        width: 200px;
+        background-color: rgba(22,55,77,0.5664);
+        transition-duration: 1s;
+        transition-delay: 2s;
+    }
+
+div:hover{
+    height:200px;
+    width: 200px;
+    border-radius: 50%;
+    background-color: black;
+}

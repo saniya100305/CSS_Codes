@@ -1,0 +1,31 @@
+.container{
+    height: 600px;
+    width: 600px;
+    background-color: rgb(240, 201, 26);
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
+    /*grid-template-columns: auto auto auto;*/
+    row-gap: 10px;
+    column-gap: 10px;
+}
+
+.item{
+   /* height: 100px;
+    width: 500x;*/
+    background-color: aqua;
+    text-align: center;
+    border: 2px solid black;
+}
+
+.one{
+    /*grid-column-start: 1;
+    grid-column-end: 4;*/
+    grid-column: 1/4;
+}
+
+.two{
+    /* grid-row-start:1;
+       grid-row-end:4; */
+    grid-row: 1/3;
+}

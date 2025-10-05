@@ -1,0 +1,14 @@
+div{
+    height:200px;
+    width: 200px;
+    background-color: rgb(191, 194, 38);
+}
+ 
+div:hover{
+    transform:translateX(100px);
+
+
+    /*ANOTHER WAYS TO WRITE 
+    transform:translateX(10px) This is for X-axis only
+    transform:translateX(10px) This is for X-axis only*/
+}

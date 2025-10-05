@@ -1,0 +1,14 @@
+#outer{
+    border:2px solid black;
+    height:300px;
+    width:300px;
+    background-color: aqua;
+    font-size: 20px;
+}
+
+#inner{
+    height:200px;
+    width:100px;
+    background-color: rgb(184, 48, 55);
+    font-size: 2em; /*FONT SIZE OF THIS WILL BE DOUBLE FROM THE OUTER*/
+}

@@ -1,0 +1,15 @@
+div{
+    height:200px;
+    width: 200px;
+    background-color: black;
+    margin: 0 auto;  /*THIS IS THE SHORT TRICK TO BRING THE BOX IN CENTRE*/
+}
+
+div:hover{
+    transform: scale(1.5);
+    /*transform:scale(0.5 ,2);
+    transform:scaleX(0.5);
+    transform:scaleY(2);
+    THIS IS FOR X AND Y AXIS WE CAN CHANGE THE SCALE LIKE THIS ALSO IN DIFFRENT WAYS
+    */
+}

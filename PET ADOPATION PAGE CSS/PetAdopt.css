@@ -1,0 +1,36 @@
+.card{
+    width: 400px;
+    border: 3px solid black;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+img{
+    width: 100%;
+    border-radius: 25px;
+}
+
+#pets{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+h2{
+    color: rgba(148, 13, 13, 0.652);
+}
+
+h4{
+    text-align: right;
+    color: cadetblue;
+}
+
+span{
+    color: rgb(171, 100, 8);
+}
+
+/*@media(max-width: 375px){
+    #pets{
+        flex-wrap: wrap;
+    }
+} THIS IS NOT WORKING EVEN WHEN THIS IS CORRECT KINDLY CHECK*/

@@ -1,0 +1,10 @@
+div{
+    height:200px;
+    width: 200px;
+    background-color: black;
+    margin: 0 auto;  /*THIS IS THE SHORT TRICK TO BRING THE BOX IN CENTRE*/
+}
+
+div:hover{
+    transform: rotate(45deg);
+}
